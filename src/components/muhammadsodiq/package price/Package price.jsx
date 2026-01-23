@@ -1,4 +1,4 @@
-import "./Partners.css";
+import "./Package price.css";
 
 const Partners = () => {
   return <div></div>;

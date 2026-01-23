@@ -1,0 +1,27 @@
+ul {
+  display: flex;
+  justify-content: start;
+  gap: 50px;
+}
+img {
+  margin-left: 200px;
+}
+nav {
+  white-space: nowrap;
+  align-items: center;
+  display: flex;
+  gap: 15px;
+}
+.icon1 {
+  margin-left: 200px;
+}
+button {
+  width: 200px;
+  height: 60px;
+  border-radius: 20px;
+  background: #39a0a7;
+  color: #ffffff;
+  border: none;
+  text-align: center;
+  margin-left: 20px;
+}

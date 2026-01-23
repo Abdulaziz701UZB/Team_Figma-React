@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css?family=Rowdies:300,regular,700");
+@import url("https://fonts.googleapis.com/css?family=Outfit:100,200,300,regular,500,600,700,800,900");
+main {
+  position: relative;
+  background-image: url(../../../assets/Ice\ Cream\ \ bg.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 1820px;
+  height: 900px;
+  margin-left: -190px;
+  margin-top: 21px;
+}
+h1 {
+  position: absolute;
+  height: 250px;
+  font-family: "Rowdies";
+  font-weight: 700;
+  font: bold;
+  font-size: 200px;
+  line-height: 250px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-left: 474px;
+  margin-top: 450px;
+}
+h2 {
+  position: absolute;
+  height: 250px;
+  font-family: "Rowdies";
+  font-weight: 700;
+  font: bold;
+  font-size: 200px;
+  line-height: 250px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-left: 1005px;
+  margin-top: 450px;
+}
+
+.image {
+  width: 74px;
+  height: 135px;
+  margin-top: 490px;
+  margin-left: 195px;
+}
+.banner__text {
+  width: 453px;
+  height: 92px;
+  margin-top: 84px;
+  margin-left: 160px;
+  font-family: "Outfit";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  color: #ffffff;
+}
+main button {
+  width: 200px;
+  height: 50px;
+  margin-top: 16px;
+  border-radius: 20px;
+  margin-left: 160px;
+}
