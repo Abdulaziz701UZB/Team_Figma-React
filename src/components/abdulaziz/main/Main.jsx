@@ -5,7 +5,7 @@ const Main = ({ aimage, btn }) => {
     <main>
       <div className="banner">
         <h1 className="main__h1">Ice</h1>
-        <h2 className="main__h1">cream</h2>
+        <h2 className="main__h2">cream</h2>
         <img className="image" src={aimage} />
         <p className="banner__text">
           Suspendisse consequat bibendum dui at finibus. Nullam turpis <br />{" "}
