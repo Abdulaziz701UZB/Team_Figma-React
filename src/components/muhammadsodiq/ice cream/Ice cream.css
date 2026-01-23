@@ -1,0 +1,55 @@
+.ice-cream {
+  display: flex;
+  flex-direction: column;
+  background-color: #39a0a7;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  margin-top: 100px;
+}
+
+.ice-cream--title {
+  color: white;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 700;
+  font-style: Regular;
+  font-size: 50px;
+  text-transform: capitalize;
+}
+
+.ice-cream__cont {
+  margin-top: 50px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.ice-cream__cart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.ice-cream__cart--img {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background-color: #f08080;
+  padding: 20px;
+}
