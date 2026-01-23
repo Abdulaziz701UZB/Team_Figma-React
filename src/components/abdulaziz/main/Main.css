@@ -11,7 +11,7 @@ main {
   margin-left: -190px;
   margin-top: 21px;
 }
-h1 {
+.main__h1 {
   position: absolute;
   height: 250px;
   font-family: "Rowdies";
@@ -24,7 +24,7 @@ h1 {
   margin-left: 474px;
   margin-top: 450px;
 }
-h2 {
+.main__h2 {
   position: absolute;
   height: 250px;
   font-family: "Rowdies";
