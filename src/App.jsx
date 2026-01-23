@@ -1,4 +1,8 @@
 import Header from "./components/abdulaziz/header/Header";
+
+const nav = ["Home", "Menu", "Pages", "Shop", "Blogs", "Contact Us"];
+import Sweeny from "./assets/Sweeny.png";
+
 import Main from "./components/abdulaziz/main/Main";
 import Proin from "./components/abdulaziz/proin/Proin";
 
