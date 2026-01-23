@@ -17,8 +17,8 @@ import Vanilla from "./components/rahmatullo/vanilla/Vanilla";
 import SpecialMenu from "./components/rahmatullo/special menu/Special Menu";
 
 import iceCreamimg1 from "./assets/ice-cream-cart-img1.jpg";
-import iceCreamimg2 from "./assets/ice-cream-cart-img2.jpg";
-import iceCreamimg3 from "./assets/ice-cream-cart-img3.webp";
+import iceCreamimg2 from "./assets/ice-cream-cart-img1.jpg";
+import iceCreamimg3 from "./assets/ice-cream-cart-img1.jpg";
 import IceCreamStarts from "./assets/ice-cream-cart-star.png";
 
 const iceCream__cart = [
